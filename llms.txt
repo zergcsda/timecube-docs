@@ -1,0 +1,53 @@
+# TimeCube - Focus & Collect
+
+> TimeCube combines a Pomodoro focus timer, daily habit tracker, two-way Apple Calendar sync, and nearly 300 collectible reward cards (from Common to 6-star Prismatic) across iPhone, iPad, and Apple Watch with iCloud sync and Family Sharing.
+
+## Overview
+
+- **App Name**: TimeCube - Focus & Collect (TimeCube 专注翻卡)
+- **Category**: Productivity
+- **Platforms**: iOS, iPadOS, watchOS
+- **Pricing**: Free to download
+- **Official Website**: https://timecube.keepsub.com/
+- **App Store**: https://apps.apple.com/app/id6756714774
+- **Support Contact**: support@keepsub.com
+- **Publisher**: KeepSub
+
+## Key Features
+
+- Pomodoro focus timer that rewards every completed session with a collectible card
+- Nearly 300 collectible cards from Common up to 6-star Prismatic rarity
+- Daily habit tracker with two-way Apple Calendar sync and streak tracking
+- Standalone Apple Watch app, Live Activities, and Home Screen widgets
+- iCloud sync across iPhone, iPad, and Apple Watch plus Apple Family Sharing
+- 18 languages supported, suitable for both adults and kids
+
+## Frequently Asked Questions
+
+### How does TimeCube gamify focus sessions?
+Every completed Pomodoro focus session lets you draw a collectible card ranging from Common up to 6-star Prismatic rarity, stored in your Card Binder.
+
+### Does TimeCube support Apple Watch and Apple Calendar?
+Yes. TimeCube includes a dedicated Apple Watch timer with streak and coin badges, Live Activities, Home Screen widgets, and two-way Apple Calendar sync via iCloud.
+
+### Is TimeCube suitable for families and kids?
+Yes. TimeCube is designed for daily routines for both adults and kids, and TimeCube Pro supports Apple Family Sharing.
+
+## Official Pages
+
+- [Home (English)](https://timecube.keepsub.com/)
+- [主页 (中文)](https://timecube.keepsub.com/index_zh.html)
+- [Support](https://timecube.keepsub.com/support.html)
+- [Privacy Policy](https://timecube.keepsub.com/privacy.html)
+- [Terms of Service](https://timecube.keepsub.com/terms.html)
+- [App Store](https://apps.apple.com/app/id6756714774)
+
+## More Apps & Sites by KeepSub
+
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
+- [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
+- [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
+- [Lumina](https://lumina.keepsub.com/) — 9 offline pixel-art arcade & puzzle games in one app (iOS & iPad)
+- [Tithe of Ash](https://titheofash.keepsub.com/) — Offline gothic pixel-art action RPG (iOS & iPad)
+- [AI 创业雷达 (FounderRadar)](https://aihot.keepsub.com/) — Curated daily AI & indie founder intelligence
